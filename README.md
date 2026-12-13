@@ -1,6 +1,5 @@
 ![linxMeng23 · Open source, AI tools and desktop apps](./terminal-loop.svg)
 
-我做桌面小工具和 Magpie 插件，也给自己常用的开源项目修 bug。
 
 ### 开源贡献
 
