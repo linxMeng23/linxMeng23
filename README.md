@@ -1,5 +1,3 @@
-我做桌面小工具和 Magpie 插件，也给自己常用的开源项目修 bug、报问题。
-
 ### 参与贡献的开源项目
 
 - [**Cindy**](https://github.com/makecindy/cindy) · 开箱即用的开源 AI Agent
