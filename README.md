@@ -10,7 +10,6 @@
 - [**openbot**](https://github.com/nightly-labs/openbot) · 在本地电脑上运行一组 AI Agent
 - [**Agentero**](https://github.com/poco-ai/Agentero) · 人与 Agent 协作的科研工作台
 - [**DeepTutor**](https://github.com/HKUDS/DeepTutor) · 开源的个性化辅导工具
-- [**Magpie**](https://github.com/yetone/magpie) · AI 模型网关与多账号管理
 - [**github-chinese**](https://github.com/setube/github-chinese) · GitHub 界面中文化浏览器扩展
 - [**WSM**](https://github.com/mxhm11cr/WSM) · 在 Windows 上运行 macOS 应用
 - [**Orchbee**](https://github.com/i-need-token/orchbee) · 在同一空间编排多个 Agent
