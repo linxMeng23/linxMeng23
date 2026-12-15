@@ -7,3 +7,5 @@
 ### 开源贡献
 
 [Hermes Agent](https://github.com/NousResearch/hermes-agent) · [T3 Code](https://github.com/pingdotgg/t3code) · [Cindy](https://github.com/makecindy/cindy) · [Orca](https://github.com/stablyai/orca) · [DroidPod](https://github.com/HyunSeob/droidpod) · [OrchBee](https://github.com/i-need-token/orchbee) · [github-chinese](https://github.com/setube/github-chinese)
+
+[查看我提交过的全部公开 PR →](https://github.com/search?q=is%3Apr+author%3AlinxMeng23+is%3Apublic&type=pullrequests)
