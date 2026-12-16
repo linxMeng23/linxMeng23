@@ -2,7 +2,7 @@
 
 - [**Pomodoro Timer**](https://github.com/linxMeng23/Pomodoro-Timer) · Windows 桌面番茄钟，可自定义时长和铃声。
 - [**Magpie × SureThing**](https://github.com/linxMeng23/magpie-surething) · 通过 SureThing 官方 Webhook 提交任务的 Magpie 插件。
-- **WeChat Agent Hub** · 微信接入 AI Agent 的中枢，正在开发中（私有仓库，暂未公开）。
+- **WeChat Agent Hub**
 
 ### 开源贡献
 
